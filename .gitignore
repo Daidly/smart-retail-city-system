@@ -1,0 +1,10 @@
+# 编译产物
+main.exe
+
+# IDE
+.vscode/
+
+# Others
+prompt_1.md
+prompt_2.md
+综合程序设计.pdf
